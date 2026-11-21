@@ -85,3 +85,30 @@ The same text is in the application's MENU/HELP.
 
 Building: ./build.sh (mpm 2.2+, z88card 2.1+, Python 3, and the elite-skoolkit
 elite.skool; paths at the top of build.sh).
+
+
+Playing on real hardware:
+
+Ive tested this against a wide range of ROMs and it should work on Oz3, Oz4, Oz4.7, Oz5 - pretty much everything :D
+
+you needed an 'expanded machine' ie, 128k in slot one, or slot 0
+
+Use easy link2 to transfer files to the z88. Or the terminal of your choice. 
+
+https://gitlab.com/b4works/eazylink2  
+or https://sourceforge.net/projects/z88/files/EazyLink%20Desktop%20Client/Eazylink2_1.0.4-Windows10x64.exe/download
+
+Transfer Elite.app, Elite.ap0, Elite.ap1, Elite.ap2,Elite.ap3,  
+
+
+Once you have the files on your computer...
+
+On Oz 3-4.0: You need ram installer. https://worldofspectrum.org/z88forever/basic-basinstaller.html
+
+You that to install the game.
+
+On Oz 4.5 onwards - in filer, select the elite.app, press enter to select it. The press escape - you will get a choice to install the game. Say yes!
+
+Then elite will appear in the software index and you can play the game.
+
+
